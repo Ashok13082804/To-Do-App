@@ -1,0 +1,10 @@
+{
+  "name": "omnitask-ai-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm run start:mac",
+    "start:mac": "bash start.sh",
+    "start:win": "powershell -ExecutionPolicy Bypass -File start.ps1"
+  }
+}
